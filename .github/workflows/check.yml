@@ -25,3 +25,6 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - run: mkdocs build --strict
+      # Card c3086: each Llefelys Welsh address must serve Welsh TEXT, not the English fallback (which i18n
+      # serves with lang="cy" and a 200, so only the text tells them apart). Reads the built site; publishes nothing.
+      - run: python scripts/check_welsh_pages.py --site site
