@@ -67,6 +67,7 @@ plugins:
             For Developers: I Ddatblygwyr
             For Commercial Use: I Ddefnydd Masnachol
             Home: Cartref
+            Llefelys engagement packs: Pecynnau ymgysylltu Llefelys   # Huw's line 8, corrected 28/11 (c3065)
 
 # Nav entries point at the English filenames; mkdocs-static-i18n
 # auto-resolves the .cy.md variants at build time. Editing a .cy.md
