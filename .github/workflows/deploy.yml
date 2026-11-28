@@ -37,3 +37,24 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v5
         id: deployment
+
+  # Card c3096 (the Mac 5 checker's advice in 'c3092 SITE PR'): after each deploy, read the SERVED site and turn the run
+  # red if a Llefelys Welsh address serves English text (i18n's fallback, with lang="cy" and a 200) or an English page
+  # loses its Welsh link. It only reads public pages: no secret, no Pages permission, nothing published. It tries five
+  # times, 30 seconds apart, so a cache still holding the last deploy does not give a false red.
+  served-check:
+    needs: deploy
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: |
+          for i in 1 2 3 4 5; do
+            python scripts/check_welsh_pages.py --url https://awenweave.com && exit 0
+            echo "try $i of 5 failed; waiting 30 s"; sleep 30
+          done
+          exit 1
