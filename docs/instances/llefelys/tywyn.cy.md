@@ -29,7 +29,7 @@ Hysbysebion swyddi ar-lein Gwynedd (hysbysebion, nid swyddi gwag), y mwyaf yn: G
 
 ## Llwybrau sgiliau
 
-O lwybrau'r cynnig, canfuwyd un (energy work) ac ni chanfuwyd 5 (drone work, retrofit work, aquaculture, offshore energy, care). O'r pum galwedigaeth a hysbysebwyd fwyaf yng Ngwynedd, mae gan 4 lwybr byr o alwedigaeth y mae'r cynnig yn ei henwi, a 1 heb un (Gweithwyr gofal a gofalwyr cartref) [R4]. (Mae enwau'r galwedigaethau a'r llwybrau yn Saesneg, fel yn ESCO.)
+O lwybrau'r cynnig, canfuwyd un (energy work) ac ni chanfuwyd 5 (drone work, retrofit work, aquaculture, offshore energy, care). O'r pum galwedigaeth a hysbysebwyd fwyaf yng Ngwynedd, mae gan 4 lwybr byr o alwedigaeth y mae'r cynnig yn ei enwi, a 1 heb un (Gweithwyr gofal a gofalwyr cartref) [R4]. (Mae enwau'r galwedigaethau a'r llwybrau yn Saesneg, fel yn ESCO.)
 
 [This service uses the ESCO classification of the European Commission.](http://ec.europa.eu/esco)
 These skills routes are derived from (adapted from) ESCO v1.2.1 by Llefelys; they are not ESCO itself.
