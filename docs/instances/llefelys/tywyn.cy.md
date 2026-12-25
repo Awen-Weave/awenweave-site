@@ -10,6 +10,8 @@ Darlleniad Llefelys o'r dystiolaeth, yn ôl rheol a bennwyd cyn cyfrifo; nid rha
 2. **Cynorthwywyr cegin ac arlwyo**: y llwybr sgiliau a ganfuwyd gyda'r mwyaf o hysbysebion yng Ngwynedd (224 [R2]): 'kitchen assistant' i 'kitchen porter', 10 o 13 sgil hanfodol yn gyffredin.
 3. **CPV 45 Gwaith adeiladu**: lle mae prynwyr yng Ngwynedd yn dyfarnu'r rhan fwyaf o'r contractau i gyflenwyr y tu allan i Gymru (30 o ddyfarniadau, rhwng Ebrill 2022 a Mawrth 2026, GwerthwchiGymru (Sell2Wales) [S16]).
 
+Ffigurau dros dro yw'r ffigurau swyddi ar gyfer 2024 ar y dudalen hon. Cyhoeddodd y Swyddfa Ystadegau Gwladol ffigurau diwygiedig ar 16 Rhagfyr 2026, ac nid ydynt wedi'u defnyddio yma eto. Gallent newid y ffigurau swyddi, y cymariaethau â Chymru a threfn y cyfleoedd uchod.
+
 ## Sgiliau sydd gan bobl (Cyfrifiad 2021, diwrnod y cyfrifiad 21/03/2021, SYG)
 
 | | Tywyn (bras) | Gwynedd | Cymru |
