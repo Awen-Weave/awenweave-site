@@ -10,6 +10,8 @@ Llefelys's reading of the evidence, by a rule fixed before computing; not a fore
 2. **Kitchen and catering assistants**: the found skills route with the most Gwynedd adverts (224 [R2]): kitchen assistant into kitchen porter, 10 of 13 essential skills shared.
 3. **CPV 45 Construction work**: where most Gwynedd buyers' awards go to suppliers outside Wales (30 awards, April 2022 to March 2026, Sell2Wales [S16]).
 
+The 2024 jobs figures on this page are provisional. The Office for National Statistics published revised figures on 16 December 2026, which are not used here yet. They could change the jobs figures, the comparisons with Wales and the order of the opportunities above.
+
 ## Skills held (Census 2021, census day 21/03/2021, ONS)
 
 | | Tywyn (approximate) | Gwynedd | Wales |
